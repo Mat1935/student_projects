@@ -9,7 +9,14 @@
 | Informacja1| Informacja2|
 | Informacja3| Informacja4|
 
-# tytuł
+## Nagłówek 2 stopnia
+> litwo ojczyzno moja
+
+```
+<?php
+   echo "Hello World"
+?>
+```
 
 - Element 1
 - Element 2
